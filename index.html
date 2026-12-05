@@ -201,7 +201,7 @@ main{padding-bottom:48px}
 <nav class="tabs" id="nav" aria-label="Main navigation">
   <button data-tab="home"><svg class="i" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
   <button data-tab="study"><svg class="i" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Study</span></button>
-  <button data-tab="practice"><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Quizzes</span></button>
+  <button data-tab="CBT"><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>CBT</span></button>
   <button data-tab="prog"><svg class="i" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Progress</span></button>
   <div class="ebook-side">
     <img src="cover.jpeg" alt="Auxano Literature in English ebook cover">
@@ -396,7 +396,7 @@ function homeView(){
   ${d?`<div class="label">Question of the day</div>
   <div class="card"><span class="pill gold">${esc(d.lesson)}</span><p style="margin:12px 0 14px;font:600 17px/1.5 Georgia,serif">${esc(d.q.q)}</p><button class="btn ghost" data-daily>Answer</button></div>`:''}
   <div class="label">Your progress</div>
-  <div class="card row">${ring(pct(done,total),64)}<div class="grow"><b>${done} of ${total} lessons read</b><div class="muted">Read at your own pace. Nothing is locked.</div></div></div>
+  <div class="card row">${ring(pct(done,total),64)}<div class="grow"><b>${done} of ${total} lessons read</b><div class="muted">Read at your own pace...</div></div></div>
   <div class="label">Sections</div>
   <div class="grid">${CONTENT.map(s=>`<button class="tile" data-sec="${s.id}"><strong>${esc(s.name)}</strong><div class="row">${ring(secRead(s),40)}<small>${s.texts.length} ${s.texts.length>1?'texts':'text'}</small></div></button>`).join('')}</div>`;
 }
@@ -411,7 +411,7 @@ function studyView(){
     return `<div class="crumb"><button data-back>← Study</button></div><h2>${esc(s.name)}</h2>
     <div class="label">Texts</div>${s.texts.map(t=>`<button class="tile wide" data-text="${t.id}"><div class="row">${ring(textRead(t),44)}<div class="grow"><strong>${esc(t.name)}</strong><small>${t.lessons.length} lessons${t.poem?' · poem':''}</small></div></div></button>`).join('')}`;
   }
-  return `<h2>Study</h2><p class="muted">Choose a section and read straight through.</p>
+  return `<h2>Study</h2><p class="muted">Select any section to begin.</p>
   ${CONTENT.map(s=>`<button class="tile wide" data-sec="${s.id}"><div class="row">${ring(secRead(s),44)}<div class="grow"><strong>${esc(s.name)}</strong><small>${s.texts.length} ${s.texts.length>1?'texts':'text'}</small></div></div></button>`).join('')}`;
 }
 
@@ -419,7 +419,7 @@ function textView(t){
   const sec=CONTENT.find(s=>s.id===t.sec);
   return `<div class="crumb"><button data-sec="${sec.id}">← ${esc(sec.name)}</button></div>
   <h2>${esc(t.name)}</h2>
-  <div class="card row" style="margin-top:12px">${ring(textRead(t),56)}<div class="grow"><b>Reading progress</b><div class="muted">Read straight through, or open any lesson.</div></div></div>
+  <div class="card row" style="margin-top:12px">${ring(textRead(t),56)}<div class="grow"><b>Reading progress</b><div class="muted">Read through, or skip to any lesson.</div></div></div>
   ${(t.poem||t.needsPoem)?`<button class="btn ghost" style="margin-bottom:6px" data-poem="${t.id}">${t.poem?'Read the poem':'Poem'}</button>`:''}
   ${t.lessons.map((l,i)=>`<section class="card reader" id="${l.id}"><div class="pill">${i+1} of ${t.lessons.length}</div>
     <h3 style="margin:8px 0 10px">${esc(l.title)}</h3>${l.summary.map(p=>`<p>${esc(p)}</p>`).join('')}
