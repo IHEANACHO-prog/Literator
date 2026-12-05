@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#1F5C45"><meta name="description" content="Explore Literature in English through guided lessons, literary texts and quizzes."><link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Literator">
-<title>Literator</title>
+<title>Literator | Literature-in-English WASSCE &amp; JAMB Syllabus (2026–2030)</title>
 <style>
 :root{--bg:#F4E3A0;--card:#FBF4D2;--panel:#E9EDE6;--text:#1E1E1E;--muted:#4A4A44;--primary:#1F5C45;--ptext:#FFFFFF;--accent:#D9A93A;--link:#2D4E9A;--line:#C9D2C4;--ok:#1F5C45;--bad:#A23B2C;--shadow:0 1px 2px rgba(0,0,0,.08),0 4px 14px rgba(31,92,69,.08);color-scheme:light}
 html.dark{--bg:#14231C;--card:#1B2E25;--panel:#1D3328;--text:#F4E3A0;--muted:#CFC39A;--primary:#5FA88A;--ptext:#14231C;--accent:#D9A93A;--link:#8FB0F0;--line:#2F4A3D;--ok:#5FA88A;--bad:#E8877A;--shadow:none;color-scheme:dark}
@@ -177,8 +177,10 @@ main{padding-bottom:48px}
 
 
 /* Footer enquiries pill, text-count fix, ebook cover in drawer */
-.foot-pill{display:inline-flex;align-items:center;gap:8px;padding:4px 14px 4px 4px;border-radius:999px;background:var(--panel);margin:4px 0}
-.foot-pill img{height:28px;width:auto;border-radius:999px;display:block}
+.foot-pill{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;width:fit-content;max-width:100%;padding:4px 14px 4px 4px;border-radius:999px;background:var(--panel);margin:4px auto}
+.foot-pill img{height:28px;width:auto;border-radius:999px;display:block;flex:0 0 auto}
+.foot-download{margin:0 0 8px;font-size:12px;line-height:1.5}
+.foot .foot-download a{color:var(--link)}
 .grow small{display:block;margin-top:3px}
 .ebook-side{margin-top:12px;padding:0 4px;text-align:center}
 .ebook-side img{display:block;width:100%;max-width:200px;margin:0 auto;border-radius:10px;box-shadow:var(--shadow)}
@@ -202,8 +204,8 @@ main{padding-bottom:48px}
   <button data-tab="practice"><svg class="i" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg><span>Quizzes</span></button>
   <button data-tab="prog"><svg class="i" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>Progress</span></button>
   <div class="ebook-side">
-    <img src="cover.png" alt="Auxano Literature in English ebook cover">
-    <p>Download the comprehensive ebook at <a href="https://selar.com/s5s106d47b" target="_blank" rel="noopener">https://selar.com/437k17</a></p>
+    <img src="cover.jpeg" alt="Auxano Literature in English ebook cover">
+    <p>Download the comprehensive ebook at <a href="https://selar.com/437k17" target="_blank" rel="noopener">https://selar.com/437k17</a></p>
   </div>
 </nav>
 
@@ -382,13 +384,13 @@ function render(){
   $('app').innerHTML=body+footer();
   bind();
 }
-function footer(){return `<footer class="foot"><span class="foot-label">Enquiries</span><span class="foot-pill"><img src="Logo.jpeg" alt="Auxano Institute of Technology logo"><a href="mailto:services.auxano@gmail.com">services.auxano@gmail.com</a></span><span aria-hidden="true"> &nbsp;·&nbsp; </span><a href="tel:+2348140065655">+234 814 006 5655</a></footer>`}
+function footer(){return `<footer class="foot"><span class="foot-label">Enquiries</span><p class="foot-download">Download the comprehensive ebook at "<a href="https://selar.com/437k17" target="_blank" rel="noopener">https://selar.com/437k17</a>"</p><span class="foot-pill"><img src="Logo.jpeg" alt="Auxano Institute of Technology logo"><a href="mailto:services.auxano@gmail.com">services.auxano@gmail.com</a><span aria-hidden="true">·</span><a href="tel:+2348140065655">+234 814 006 5655</a></span></footer>`}
 
 function homeView(){
   const total=LESSONS.length,done=LESSONS.filter(l=>st.read[l.id]).length;
   const resume=LESSONS.find(l=>!st.read[l.id]);
   const d=daily();
-  return `<section class="hero"><div class="kick">Literature in English</div><h1>${done?'Keep your momentum':'Welcome to Literator'}</h1>
+  return `<section class="hero"><div class="kick">Literature-in-English WASSCE &amp; JAMB Syllabus (2026–2030)</div><h1>${done?'Keep your momentum':'Welcome to Literator'}</h1>
   <p>${resume?`Next up: ${esc(resume.title)}`:'You have read every lesson.'}</p>
   ${resume?`<button class="btn" data-lesson="${resume.id}">Continue reading</button>`:''}</section>
   ${d?`<div class="label">Question of the day</div>
