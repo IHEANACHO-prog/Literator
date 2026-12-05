@@ -1,4 +1,3 @@
-
 window.LITERATOR_POEMS = {
   "poetry-1": [
     "Once upon a time, son,\nthey used to laugh with their hearts\nand laugh with their eyes:\nbut now they only laugh with their teeth,\nwhile their ice-block-cold eyes\nsearch behind my shadow.",
@@ -47,5 +46,33 @@ window.LITERATOR_POEMS = {
     "After our bloody century, the sea will groan\nunder its weight, somewhere between breasts and anus.\nFilled with toxins, her belly will not yield new islands\neven though the children of East Timor wish it so.",
     "The sea is only capable of so much history:\nNoah's monologue, the Middle Passage's cargoes,\nDarwin's examination of the turtle's shit,\nthe remains of the Titanic, and a diver's story\nabout how the coelacanth was recaptured.\nAnything else is only a fractured chela\nwe cannot preserve, once the sea's belly\nhas washed itself clean of our century's blight.",
     "Throbbing, the sea's breasts will console some exiles,\neven those shut out of Australia, drifters on a tired moon\nbut Sierra Leone won't be worth a raped woman's cry,\ndespite her broken back, this shredded garment,\nher hands swimming like horrors of red corals.\nBut do you, O Sea, long-suffering mistress,\nhave the balm to heal the wound of her children,\nhand to foot the axe, alluvial river flowing into you?\n— Syl Cheney–Coker"
+  ],
+
+  "poetry-8": [
+    "A widow lived a quiet, humble life,\nAnd kept a little farm beside her door;\nShe knew the joys and struggles of a wife,\nAnd owned a yard with hens and birds galore.",
+    "Among her birds, one cock stood proud and tall,\nHis feathers glowed beneath the morning sun;\nHis crow rang out and echoed over all,\nAnd none could match the glory he had won.",
+    "His name was Chanticleer, a noble bird,\nWhose voice rang sweeter than the morning breeze;\nHis crow was finer than the songs men heard,\nAnd echoed through the fields and leafy trees.",
+    "With Pertelote, his favourite hen, he stayed,\nWhose beauty pleased him more than all the rest;\nThey walked together through the garden shade,\nAnd shared their days in happiness and rest.",
+    "One night, as Chanticleer lay fast asleep,\nA dreadful dream disturbed his peaceful rest;\nHe saw a beast that stalked him through the deep,\nAnd felt its deadly claws upon his breast.",
+    "At dawn, he told his wife what he had seen,\nAnd spoke of how the beast had filled him with dread;\nHe feared the dream foretold what might have been,\nAnd could not shake the terror from his head.",
+    "But Pertelote dismissed his fearful tale,\nAnd called his dream a foolish, groundless fear;\nShe said that worry made his courage fail,\nAnd mocked the trembling that she saw appear.",
+    "\"Such dreams,\" she said, \"are born of troubled sleep,\nAnd not the signs of what the day may bring;\nNo beast can harm you while the hens still keep\nTheir watch around the yard where songbirds sing.\"",
+    "Yet while they spoke, a fox approached the farm,\nWith crafty eyes that glittered in the sun;\nHe crept along, concealing all his charm,\nAnd watched the cock, awaiting time to come.",
+    "His name was Russell, sly and full of guile,\nA master of deception and deceit;\nHe wore the look of innocence and smile,\nWhile plotting how to make his meal complete.",
+    "He praised the cock with words so smooth and sweet,\nAnd spoke of songs that none could ever match;\nHe said no bird on earth could sound so sweet,\nNor sing with such a rich and noble catch.",
+    "\"Your father's voice,\" he said, \"was famed and grand,\nBut yours surpasses all that I have heard;\nIf you would sing, I gladly here would stand,\nAnd listen to the music of your word.\"",
+    "Chanticleer, pleased by praise that fed his pride,\nForgot the danger lurking close at hand;\nHe raised his neck and stood with boastful stride,\nAnd sang as though he ruled the whole wide land.",
+    "But Russell waited for his chance to strike,\nAnd seized the cock before he could take flight;\nThe peaceful yard became a scene of fright,\nAs hens and widow cried with all their might.",
+    "He clutched the cock and held him by the neck,\nThen fled across the fields with swiftest pace;\nThe hens cried out, their voices in a wreck,\nWhile fear and panic swept the dwelling place.",
+    "The widow heard the dreadful cries of fear,\nAnd rushed outside to see what had gone wrong;\nShe saw the fox escaping with the bird,\nAnd raised her voice in one tremendous song.",
+    "The dogs gave chase, the hens began to cry,\nThe people ran with fury in their eyes;\nThe fox sped on beneath the open sky,\nWhile clouds of dust arose to cloud the skies.",
+    "Then Chanticleer, whose mind was quick and keen,\nConceived a plan that might restore his day;\nHe spoke to Russell in a voice serene,\nAnd knew that pride might turn the chase away.",
+    "\"Why do you run?\" the cock began to say,\n\"Why not proclaim your triumph to the crowd?\nJust boast aloud and let them hear you bray,\nAnd show the world that you have made them proud.\"",
+    "The fox, delighted by the cock's request,\nForgot the danger that his captive posed;\nHe opened wide his mouth to boast his best,\nAnd lost the grip with which the cock was closed.",
+    "Chanticleer flew to safety in a tree,\nAnd watched the fox below with burning shame;\nHe had escaped and now at last was free,\nWhile Russell stood defeated by his game.",
+    "\"Your sweet words cannot fool me once again,\nI have escaped your deadly game!\"\nThe fox had lost his chance that very day,\nAnd Chanticleer would never be the same.",
+    "He learnt that praise can hide deceit,\nAnd pride can lead to bitter defeat;\nFor those who let their vanity take flight,\nMay lose their freedom in the fox's bite.",
+    "So let this tale remind us all to see\nBeyond the honeyed words that others speak;\nFor praise may hide deceit and treachery,\nAnd those who trust too much may prove too weak.",
+    "Let wisdom guide the choices that we make,\nAnd let our pride not lead us into shame;\nFor those who fail to learn from each mistake,\nMay fall again into the selfsame game."
   ]
 };
